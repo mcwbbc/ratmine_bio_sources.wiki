@@ -1,0 +1,1 @@
+Each type of entity has its own attribute field parsing in the java loader. 
